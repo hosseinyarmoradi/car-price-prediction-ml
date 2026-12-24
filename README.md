@@ -1,2 +1,18 @@
-# car-price-prediction-ml
-Car price analysis and prediction using Python, exploratory data analysis, feature engineering, PCA, KNN, Random Forest, and XGBoost regression models.
+# Car Price Prediction
+
+A machine learning project for analyzing and predicting car prices.
+
+## Technologies
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- XGBoost
+
+## Models
+- K-Nearest Neighbors (KNN)
+- Random Forest
+- XGBoost
+
+## Author
+Hossein Yarmoradi
